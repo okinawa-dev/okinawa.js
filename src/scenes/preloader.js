@@ -74,11 +74,9 @@ export default class Preloader extends Scene {
   }
 
   addImageToLoad(data) {
-    let image = null;
-
     // Load only new images
     if (!engine.sprites.imageExists(data.path)) {
-      image = new Image();
+      const image = new Image();
 
       addEvent('load', image, () => {
         engine.preloader.incrementalLoader();
@@ -116,8 +114,6 @@ export default class Preloader extends Scene {
   }
 
   addSoundToLoad(data) {
-    let sound = null;
-
     // Load only new images
     if (!engine.sounds.soundExists(data.path)) {
       let path = data.path;
@@ -128,7 +124,7 @@ export default class Preloader extends Scene {
         path = getProtocolAndHost() + path;
       }
 
-      sound = new Audio(path);
+      const sound = new Audio(path);
       // sound.src = data.path;
       sound.load();
 

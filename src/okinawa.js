@@ -53,5 +53,5 @@ export {
   MATH,
   //
   engine,
-  init
+  init,
 };

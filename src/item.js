@@ -175,12 +175,9 @@ export default class Item {
 
   getPosition() {
     let result = new MATH.Point();
-    let parentPosition = new MATH.Point();
-    let transformedPosition = new MATH.Point();
-
     if (this._parent !== null) {
-      parentPosition = this._parent.getPosition();
-      transformedPosition = this._parent.rotation.transformPosition(
+      const parentPosition = this._parent.getPosition();
+      const transformedPosition = this._parent.rotation.transformPosition(
         this.position,
       );
       result.x = transformedPosition.x + parentPosition.x;

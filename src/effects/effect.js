@@ -36,10 +36,8 @@ export default class Effect extends Item {
     // let preFrame = this.currentFrame;
     this.lived++;
 
-    let newScaling = 1;
-
     if (this.initialScaling != 1 || this.finalScaling != 1) {
-      newScaling =
+      const newScaling =
         this.initialScaling +
         ((this.finalScaling - this.initialScaling) * this.lived) /
           this.lifeTime;

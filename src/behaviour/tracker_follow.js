@@ -27,7 +27,7 @@ export default class TrackerFollow extends Tracker {
   step(dt) {
     let pos = this.getPosition();
     let targetPos = this.targetOb.getPosition();
-    let direction = null;
+    let direction;
     let forceDetach = false;
 
     // The target has been removed from the scene

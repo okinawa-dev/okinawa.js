@@ -91,7 +91,7 @@ class Engine {
       setTimeout(() => {
         try {
           this.externalCallback(eventType, id, message);
-        } catch (err) {
+        } catch {
           this.logs.log(
             'Engine::external',
             'Error with external callback with event ' + eventType + ' ' + id,
